@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Snake Game - Premium Edition</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <script src="//imasdk.googleapis.com/js/sdkloader/ima3.js"></script>
+</head>
+
+<body>
+    <div id="app-wrapper">
+        <div id="hud" class="hidden">
+            <div class="score">SCORE: <span id="current-score">0</span></div>
+        </div>
+
+        <div id="game-app">
+
+        <main id="main-container">
+            <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+
+            <div id="ad-container"></div>
+
+
+            <div id="ui-layer">
+
+                <div id="startup-popup" class="popup">
+                    <h1>Ready to Play?</h1>
+                    <p>Enter the neon world of Snake.</p>
+                    <div class="popup-options">
+                        <div class="option active" data-value="yes">
+                            <span class="key">ENTER</span> PLAY
+                        </div>
+                        <div class="option" data-value="no">
+                            <span class="key">BACKSPACE</span> EXIT
+                        </div>
+                    </div>
+                </div>
+
+
+                <div id="gameover-popup" class="popup hidden">
+                    <h1>Game Over</h1>
+                    <p id="final-score">Score: 0</p>
+                    <div class="popup-options">
+                        <div class="option active" data-value="yes">
+                            <span class="key">ENTER</span> AGAIN
+                        </div>
+                        <div class="option" data-value="no">
+                            <span class="key">BACKSPACE</span> EXIT
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div id="resume-overlay" class="popup hidden">
+                    <h1>Ad Paused</h1>
+                    <p>Click or press ENTER to resume watching the ad</p>
+                </div>
+            </div>
+        </main>
+        </div>
+    </div>
+
+
+    <script src="game.js"></script>
+    <script src="ads.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
